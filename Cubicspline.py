@@ -1,3 +1,5 @@
+# ChatGPT was used for research purposes in developing the code for this IA. All the code was human written. 
+
 import numpy as np 
 import matplotlib.pyplot as plt 
 from scipy.interpolate import CubicSpline 
